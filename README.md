@@ -4,10 +4,12 @@
 
 Scrapboard is a native, local-first Windows whiteboard built with Rust and egui. Arrange notes, checklists, images, links, and sketches on a canvas that works offline.
 
-[Download the Windows x64 beta](https://github.com/botstack-ai/scrapboard-beta/releases/download/v1.0.0-beta.10/scrapboard-1.0.0-beta.10-windows-x64.zip) · [Beta 10 release notes](https://github.com/botstack-ai/scrapboard-beta/releases/tag/v1.0.0-beta.10)
+[Download the Windows x64 beta](https://github.com/botstack-ai/scrapboard-beta/releases/download/v1.0.0-beta.11/scrapboard-1.0.0-beta.11-windows-x64.zip) · [Beta 11 release notes](https://github.com/botstack-ai/scrapboard-beta/releases/tag/v1.0.0-beta.11)
 
-## What's in Beta 10
+## What's in Beta 11
 
+- **Groups.** Use **+ Group** to organize cards. Double-click the title to rename, drag to move, and use the arrow to collapse or expand. The **...** menu offers automatic layout, free placement and one-time arrangement.
+- **Click to place.** Click the canvas or a group before adding or pasting a card. PNG exports show the visible layout, while editable board files include collapsed cards too.
 - **Animated GIFs.** Add a GIF as an image and click **Play GIF**. Playback stops when the GIF leaves the visible canvas. Choose **Efficient** or **Original resolution** under **Settings → GIF playback**, or turn animation off.
 - **Board sharing.** Export an editable .scrapboard file or a PNG with the Scrapboard logo and project address. Use **Import** next to **+ New** to open shared boards as copies.
 - **Settings.** Cloud Sync, Mobile, and the canvas background pattern are in one menu.
@@ -19,7 +21,7 @@ Scrapboard is a native, local-first Windows whiteboard built with Rust and egui.
 
 ## Quick start
 
-1. Download `scrapboard-1.0.0-beta.10-windows-x64.zip` from the release's **Assets** and extract it.
+1. Download `scrapboard-1.0.0-beta.11-windows-x64.zip` from the release's **Assets** and extract it.
 2. Run `scrapboard.exe`. The portable beta requires no installer or account.
 3. Explore the sample board or create your own. The ZIP includes the user guide and icons.
 
