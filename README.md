@@ -2,18 +2,28 @@
 
 # Scrapboard
 
-Scrapboard is a local-first whiteboard for Windows, with an iPhone and iPad preview. Arrange notes, checklists, images, links and sketches offline. Cloud sync is optional.
+Scrapboard is a local-first whiteboard for Windows, iPhone and iPad. Arrange notes, checklists, images, links and sketches offline. Cloud sync is optional.
 
-- [Windows x64 · Beta 12](https://github.com/YelenaHD/scrapboard-beta/releases/download/v1.0.0-beta.12/scrapboard-1.0.0-beta.12-windows-x64.zip)
-- [iPhone and iPad · Preview 0.2.0](https://github.com/YelenaHD/scrapboard-beta/releases/download/v1.0.0-beta.12/Scrapboard.ipa)
-- [Release notes](https://github.com/YelenaHD/scrapboard-beta/releases/tag/v1.0.0-beta.12)
+- [Windows x64 · 1.0.0](https://github.com/YelenaHD/scrapboard-beta/releases/download/v1.0.0/scrapboard-1.0.0-windows-x64.zip)
+- [iPhone and iPad · 1.0.0](https://github.com/YelenaHD/scrapboard-beta/releases/download/v1.0.0/Scrapboard.ipa)
+- [Release notes](https://github.com/YelenaHD/scrapboard-beta/releases/tag/v1.0.0)
 
-## What's new in Beta 12
+## Scrapboard 1.0.0
 
-- **Scrapboard Cloud.** Back up both devices before syncing. Windows syncs automatically when enabled. On iOS, use **Cloud → Sync now**. All boards sync together without end-to-end encryption. If versions conflict, choose one complete workspace.
-- **Cloud AI access.** Sync on iOS and grant access per board under **Cloud**. Trusted MCP clients connected through Windows with **Stay signed in** and **Cloud Sync** enabled can read granted boards and edit notes and links. Access is off by default.
-- **Compact groups on Windows.** Automatic layout uses the space needed by text cards and preserves image proportions.
-- **iOS preview.** Re-sign the IPA for sideloading on iOS or iPadOS 16 or later. Drag cards by their title bar and pinch to zoom. Some desktop features are still Windows-only.
+This first stable release adds end-to-end encryption for cloud boards and media. Board names, filenames and image dimensions are encrypted too. Files use random storage names and padding to obscure their exact sizes.
+
+### Set up encrypted sync
+
+1. **Upgrading from Beta 12?** Back up every device and finish syncing with the old apps first. Close them once Windows has your latest boards. After migration, use version 1.0.0 or later on every device.
+2. On one Windows PC, sign in under **Settings → Cloud Sync**. Create a recovery code, save it offline and re-enter it. Windows checks the existing cloud snapshot and creates a local ZIP with linked media before migration. Wait for **Up to date**.
+3. On other devices, sign in with the same account and enter the saved code. On iOS, use **Cloud → Sync now**. Windows syncs automatically when enabled. A conflict requires choosing one complete workspace.
+4. Cloud AI access resets during migration. To share a board again, sync on iOS and open **Cloud → AI access** for that board. Trusted MCP clients connected through a signed-in Windows PC with **Stay signed in** and sync enabled can read shared boards and edit notes and links.
+
+**Keep the recovery code private.** Resetting your password cannot restore the key. Local files, exports and folder sync are outside cloud encryption. Earlier media and historical backups may still contain readable data. The service can see account identifiers, revisions, object counts, transfer times and approximate sizes.
+
+### iPhone and iPad
+
+Re-sign the IPA for sideloading on iOS or iPadOS 16 or later. Drag cards by the title bar and pinch to zoom. Initial cloud encryption setup requires Windows. Some desktop features are Windows-only.
 
 ## Windows features
 
@@ -30,10 +40,10 @@ Scrapboard is a local-first whiteboard for Windows, with an iPhone and iPad prev
 
 ## Windows quick start
 
-1. Download `scrapboard-1.0.0-beta.12-windows-x64.zip` from the release's **Assets** and extract it.
-2. Run `scrapboard.exe`. The portable beta requires no installer or account.
+1. Download `scrapboard-1.0.0-windows-x64.zip` from the release's **Assets** and extract it.
+2. Run `scrapboard.exe`. The portable app requires no installer or account.
 3. Explore the sample board or create your own. The ZIP includes the user guide and icons.
 
-The beta executable is unsigned, so Windows SmartScreen may show a warning.
+The executable is unsigned, so Windows SmartScreen may show a warning.
 
 [Third-party licenses](THIRD-PARTY-LICENSES.txt)
