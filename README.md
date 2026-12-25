@@ -4,11 +4,17 @@
 
 Scrapboard is a local-first whiteboard for Windows, iPhone and iPad. Arrange notes, checklists, images, links and sketches offline. Cloud sync is optional.
 
-- [Windows x64 · 1.0.1](https://github.com/YelenaHD/scrapboard-beta/releases/download/v1.0.1/scrapboard-1.0.1-windows-x64.zip)
+- [Windows x64 · 1.0.2](https://github.com/YelenaHD/scrapboard-beta/releases/download/v1.0.2/scrapboard-1.0.2-windows-x64.zip)
 - [iPhone and iPad · 1.0.1](https://github.com/YelenaHD/scrapboard-beta/releases/download/v1.0.1/Scrapboard.ipa)
-- [Release notes](https://github.com/YelenaHD/scrapboard-beta/releases/tag/v1.0.1)
+- [Release notes](https://github.com/YelenaHD/scrapboard-beta/releases/tag/v1.0.2)
 
-## Scrapboard 1.0.1
+## Scrapboard 1.0.2 for Windows
+
+- Images load in the background so you can keep moving around the board while they open.
+- Visible images load first. Scrapboard then preloads up to eight nearby images within the existing 16-image offscreen cache.
+- Returning to a recently viewed area reuses cached previews. Image quality is unchanged.
+
+## Cloud sync and updates
 
 - **Windows** now lets you grant or revoke cloud AI access for the current board under **Settings → Cloud Sync** after syncing. The sidebar switch controls local access separately. Connected agents can read shared boards and edit notes and links.
 - **Windows** checks GitHub for stable updates at startup. Downloads and installation remain manual.
@@ -46,7 +52,7 @@ Re-sign the IPA for sideloading on iOS or iPadOS 16 or later. Drag cards by the 
 
 ## Windows quick start
 
-1. Download `scrapboard-1.0.1-windows-x64.zip` from the release's **Assets** and extract it.
+1. Download `scrapboard-1.0.2-windows-x64.zip` from the release's **Assets** and extract it.
 2. Run `scrapboard.exe`. The portable app requires no installer or account.
 3. Explore the sample board or create your own. The ZIP includes the user guide and icons.
 
